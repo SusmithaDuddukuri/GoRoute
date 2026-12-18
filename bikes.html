@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bike rentals · GoRoute</title><meta name="description" content="Rent scooters, commuters and electric bikes."><meta name="theme-color" content="#0a5c36">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="bikes"><div id="nav-root"></div>
+<section class="page-head"><div class="container"><h1>Bike rentals</h1><form id="bikeSearch" class="inline-form wide" novalidate>
+<div class="field"><label for="kCity">City</label><select id="kCity"></select></div><div class="field"><label for="kDate">Pickup date</label><input type="date" id="kDate"></div>
+<div class="field"><label for="kDur">Duration</label><input type="number" id="kDur" min="1" max="30" value="1"></div><div class="field"><label for="kUnit">Unit</label><select id="kUnit"><option value="day">Days</option><option value="hour">Hours</option></select></div>
+<button class="btn btn-primary" type="submit">Find bikes</button></form><div class="err" id="kErr" style="color:#ffd7d3"></div></div></section>
+<main class="container section"><div class="row spread" style="margin-bottom:1rem"><div class="chips"><button class="chip active" data-btype="" type="button">All</button><button class="chip" data-btype="Scooter" type="button">Scooters</button><button class="chip" data-btype="Commuter" type="button">Commuters</button><button class="chip" data-btype="Sports" type="button">Sports</button><button class="chip" data-btype="Cruiser" type="button">Cruisers</button><button class="chip" data-btype="Electric" type="button">Electric</button></div>
+<div class="row"><input id="kText" placeholder="Search brand or model" style="width:210px" aria-label="Search bikes"><select id="kSort" style="width:auto" aria-label="Sort"><option value="price">Lowest price</option><option value="rating">Top rated</option><option value="popular">Most booked</option></select></div></div>
+<div class="results-bar" id="bikeBar"></div><div id="bikeResults"></div></main>
+<div id="footer-root"></div>
+<script src="data/cities.js"></script><script src="js/common.js"></script><script src="js/bikes.js"></script>
+</body></html>

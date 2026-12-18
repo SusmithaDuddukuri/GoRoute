@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bus tickets · GoRoute</title><meta name="description" content="Search and book intercity bus tickets."><meta name="theme-color" content="#0a5c36">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="buses"><div id="nav-root"></div>
+<section class="page-head"><div class="container"><h1>Bus tickets</h1><form id="busSearch" class="inline-form" novalidate>
+<div class="field"><label for="sFrom">From</label><select id="sFrom"></select></div><div class="field"><label for="sTo">To</label><select id="sTo"></select></div><div class="field"><label for="sDate">Date</label><input type="date" id="sDate"></div>
+<div class="row"><button class="icon-btn" id="sSwap" type="button" aria-label="Swap cities">⇄</button><button class="btn btn-primary" type="submit">Search</button></div></form><div class="err" id="sErr" style="color:#ffd7d3"></div></div></section>
+<main class="container results-layout"><aside class="filters card" aria-label="Filters"><div class="row spread"><h3 style="margin:0">Filters</h3><button class="btn btn-ghost btn-sm" id="fReset" type="button">Reset</button></div>
+<div><h4>Bus type</h4><label class="opt"><input type="checkbox" data-ftype="Seater"> Seater</label><label class="opt"><input type="checkbox" data-ftype="Sleeper"> Sleeper</label><label class="opt"><input type="checkbox" data-ftype="AC Seater"> AC Seater</label><label class="opt"><input type="checkbox" data-ftype="AC Sleeper"> AC Sleeper</label><label class="opt"><input type="checkbox" data-ftype="Volvo Multi-Axle AC"> Volvo AC</label></div>
+<div><h4>Departure</h4><label class="opt"><input type="checkbox" data-fband="morning"> Morning (5am–12pm)</label><label class="opt"><input type="checkbox" data-fband="afternoon"> Afternoon (12–5pm)</label><label class="opt"><input type="checkbox" data-fband="evening"> Evening (5–9pm)</label><label class="opt"><input type="checkbox" data-fband="night"> Night (9pm–5am)</label></div>
+<div><h4>Max price: <span id="fPriceVal">₹0</span></h4><input type="range" id="fPrice" min="0" max="0" step="10" value="0" aria-label="Maximum price"></div>
+<div class="field"><label for="fSort">Sort by</label><select id="fSort"><option value="price">Lowest price</option><option value="duration">Shortest trip</option><option value="departure">Earliest departure</option><option value="rating">Top rated</option></select></div></aside>
+<section><div class="results-bar" id="resultsBar"></div><div id="results"></div></section></main>
+<div id="footer-root"></div>
+<script src="data/cities.js"></script><script src="js/common.js"></script><script src="js/buses.js"></script>
+</body></html>

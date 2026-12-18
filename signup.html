@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Create your account · GoRoute</title><meta name="description" content="Create your account"><meta name="theme-color" content="#0a5c36">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="signup"><div id="nav-root"></div>
+<main class="auth-wrap"><div class="card auth-card"><h1 style="font-size:1.8rem">Create your account</h1><form id="signupForm" novalidate class="grid"><div class="field"><label for="name">Full name</label><input id="name" autocomplete="name" required></div><div class="field"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required></div>
+<div class="field"><label for="password">Password</label><div class="row" style="flex-wrap:nowrap"><input id="password" type="password" autocomplete="new-password" required><button class="btn btn-ghost btn-sm" data-eye="password" type="button">Show</button></div></div>
+<div class="field"><label for="confirm">Confirm password</label><input id="confirm" type="password" autocomplete="new-password" required></div>
+<fieldset style="border:1.5px solid var(--rail);border-radius:6px"><legend class="small">I want to</legend><label class="pay-opt"><input type="radio" name="role" value="rider" checked> <span>Book trips (rider)</span></label><label class="pay-opt"><input type="radio" name="role" value="operator"> <span>List my cabs or bikes (operator)</span></label></fieldset>
+<button class="btn btn-primary btn-block" type="submit">Create account</button></form><div class="err" id="authErr" role="alert"></div><p class="small" style="margin-top:1rem">Already registered? <a href="login.html">Log in</a></p></div></main>
+<div id="footer-root"></div>
+<script src="data/cities.js"></script><script src="js/common.js"></script><script src="js/auth.js"></script>
+</body></html>

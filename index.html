@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Buses, cabs and bike rentals · GoRoute</title><meta name="description" content="Book intercity buses, cabs and bike rentals across India in one place."><meta name="theme-color" content="#0a5c36">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="home"><div id="nav-root"></div>
+
+<main><section class="hero"><div class="container hero-grid"><div>
+<h1>Every road, one booking</h1><p class="lead">Reserve a bus seat, call a cab for the city or the highway, or rent a bike by the hour. Pay once, travel on.</p>
+<div class="milestones"><div class="stone"><b id="statCities">60</b><span>cities</span></div><div class="stone"><b id="statRoutes">3,540</b><span>bus routes</span></div><div class="stone"><b>3,000</b><span>cabs</span></div><div class="stone"><b>3,600</b><span>bikes</span></div></div></div>
+<div class="board"><div class="tabs" role="tablist"><button class="tab active" data-tab="bus" role="tab" type="button">🚌 Bus</button><button class="tab" data-tab="cab" role="tab" type="button">🚖 Cab</button><button class="tab" data-tab="bike" role="tab" type="button">🛵 Bike</button></div>
+<form id="busForm" novalidate><div class="swap-row"><div class="field"><label for="bFrom">From</label><select id="bFrom"></select></div><button class="icon-btn" id="bSwap" type="button" aria-label="Swap cities">⇄</button><div class="field"><label for="bTo">To</label><select id="bTo"></select></div></div>
+<div class="field"><label for="bDate">Travel date</label><input type="date" id="bDate"></div><div class="err" id="bErr"></div><button class="btn btn-primary btn-block" type="submit">Search buses</button></form>
+<form id="cabForm" class="hidden" novalidate><div class="field"><label for="cFrom">Pickup city</label><select id="cFrom"></select></div><div class="field"><label for="cTo">Drop city</label><select id="cTo"></select></div>
+<div class="field"><label for="cDate">Date</label><input type="date" id="cDate"></div><div class="err" id="cErr"></div><button class="btn btn-primary btn-block" type="submit">Find cabs</button></form>
+<form id="bikeForm" class="hidden" novalidate><div class="field"><label for="kCity">City</label><select id="kCity"></select></div><div class="form-grid"><div class="field"><label for="kDate">Pickup date</label><input type="date" id="kDate"></div>
+<div class="field"><label for="kDays">Days</label><select id="kDays"><option>1</option><option>2</option><option>3</option><option>5</option><option>7</option><option>14</option></select></div></div><div class="err" id="kErr"></div><button class="btn btn-primary btn-block" type="submit">Find bikes</button></form></div></div></section>
+<section class="container section"><h2>Popular bus routes</h2><div class="grid grid-4" id="popularRoutes"></div></section>
+<section class="container section"><h2>Why book on GoRoute</h2><div class="grid grid-3">
+<div class="card feature"><h3><span class="ico">💺</span>Pick your exact seat</h3><p class="muted">See the live seat map, choose your boarding point and get a ticket with a code.</p></div>
+<div class="card feature"><h3><span class="ico">🧾</span>Fares shown upfront</h3><p class="muted">City and outstation cab fares are calculated before you book. Tolls are the only extra.</p></div>
+<div class="card feature"><h3><span class="ico">↩️</span>Cancel in one tap</h3><p class="muted">Cancel from My bookings and get the refund in your wallet straight away.</p></div></div></section>
+<section class="container section"><h2>How it works</h2><ol class="steps"><li><b>Search</b><br><span class="muted">Choose bus, cab or bike and enter your trip.</span></li><li><b>Select</b><br><span class="muted">Compare options, filter and pick the one you like.</span></li><li><b>Pay and go</b><br><span class="muted">Apply a coupon, pay and keep your ticket in My bookings.</span></li></ol></section>
+<section class="container section"><div class="card row spread"><div><h3 style="margin:0">Save on your first trip</h3><p class="muted" style="margin:.3rem 0 0">Use FIRST100 for ₹100 off. More codes are on the offers page.</p></div><a class="btn btn-green" href="offers.html">See all offers</a></div></section>
+<section class="container section"><h2>Rent a bike in your city</h2><div class="chips" id="cityChips"></div></section></main>
+<div id="footer-root"></div>
+<script src="data/cities.js"></script><script src="js/common.js"></script><script src="js/home.js"></script>
+</body></html>

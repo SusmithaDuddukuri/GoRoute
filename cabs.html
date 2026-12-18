@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cabs · GoRoute</title><meta name="description" content="Book city rides and outstation cabs."><meta name="theme-color" content="#0a5c36">
+<link rel="manifest" href="manifest.json"><link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head>
+<body data-page="cabs"><div id="nav-root"></div>
+<section class="page-head"><div class="container"><h1>Cabs</h1><form id="cabSearch" class="inline-form wide" novalidate>
+<div class="field"><label>Trip type</label><div class="seg"><label><input type="radio" name="mode" value="local" checked><span>City ride</span></label><label><input type="radio" name="mode" value="out"><span>Outstation</span></label></div></div>
+<div class="field"><label for="cFrom">Pickup city</label><select id="cFrom"></select></div>
+<div id="localBox" class="field"><label for="cPick">Pickup location</label><input id="cPick" placeholder="e.g. MG Road metro"></div>
+<div id="outBox" class="field hidden"><label for="cTo">Drop city</label><select id="cTo"></select><label style="margin-top:.4rem"><input type="checkbox" id="cRound"> Round trip</label></div>
+<div class="field"><label for="cDate">Date</label><input type="date" id="cDate"></div><div class="field"><label for="cTime">Pickup time</label><input type="time" id="cTime"></div>
+<button class="btn btn-primary" type="submit">Show fares</button></form><div class="err" id="cErr" style="color:#ffd7d3"></div></div></section>
+<main class="container section"><div class="card" style="margin-bottom:1.2rem" id="localExtra"><div class="form-grid"><div class="field"><label for="cDrop">Drop location</label><input id="cDrop" placeholder="e.g. Kempegowda Airport"></div>
+<div class="field"><label for="cKm">Distance: <b id="kmVal">8 km</b></label><input type="range" id="cKm" min="1" max="60" value="8"></div></div><p class="small muted" style="margin:0">Used for city rides. Evening and morning peak hours add a 20% surge.</p></div>
+<div id="cabResults"></div></main>
+<div id="footer-root"></div>
+<script src="data/cities.js"></script><script src="js/common.js"></script><script src="js/cabs.js"></script>
+</body></html>
